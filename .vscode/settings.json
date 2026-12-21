@@ -1,6 +1,13 @@
 {
     "workbench.editorAssociations": {
         "*.copilotmd": "vscode.markdown.preview.editor",
-        "file:/**/*.xlsx": "jupyter-data-wrangler"
-    }
+        "file:/**/*.xlsx": "jupyter-data-wrangler",
+        "*.md": "vscode.markdown.editor"
+    },
+    "terminal.integrated.env.windows": { 
+        "QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe" 
+    },
+    "notebook.formatOnSave.enabled": true,
+    "[python]": { "editor.defaultFormatter": "charliermarsh.ruff" }
+
 }
